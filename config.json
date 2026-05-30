@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenvecrypt",
+        "uuid": 5536320,
+        "checksum": "2rmv0a"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
